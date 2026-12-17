@@ -1,0 +1,83 @@
+{
+  "version": "2.0",
+  "pipeline_stage": "validated",
+  "authors": {
+    "Claudio, Campus": {
+      "orcid": "0000-0002-7097-4500",
+      "affiliations": [
+        {
+          "name": "Unit for Visually Impaired People, Istituto Italiano di Technologia"
+        }
+      ]
+    },
+    "Signorini Sabrina": {},
+    "Helene, Vitali": {},
+    "De Giorgis Valentina, ": {},
+    "Papalia Grazia": {},
+    "Morelli Federica": {},
+    "Monica, Gori": {
+      "orcid": "0000-0002-5616-865X",
+      "affiliations": [
+        {
+          "name": "Unit for Visually Impaired People, Istituto Italiano di Technologia"
+        }
+      ]
+    }
+  },
+  "related_identifiers": [
+    {
+      "identifier": "10.5281/zenodo.5547291",
+      "identifier_type": "DOI",
+      "relation_type": "IsDerivedFrom"
+    },
+    {
+      "identifier": "https://github.com/nemarDatasets/nm001797",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "https://nemar.org/dataset/nm001797",
+      "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    }
+  ],
+  "title": "Dataset for the study Sensitive period for the plasticity of alpha activity in humans",
+  "license": "CC-BY-4.0",
+  "dataset_type": "raw",
+  "resource_type_general": "Dataset",
+  "modalities": [
+    "eeg"
+  ],
+  "resource_type_specific": "EEG Dataset",
+  "sizes": [
+    "86.49 MB (30 files)"
+  ],
+  "formats": [
+    ".eeg",
+    ".html",
+    ".json",
+    ".md",
+    ".tsv",
+    ".vhdr",
+    ".vmrk"
+  ],
+  "description": "EEG dataset accompanying a study of the sensitive period for plasticity of alpha-band activity in the human brain. The data comprise 14 recordings (about 1.27 hours in total), converted to BIDS from an open-access Zenodo deposit.",
+  "keywords": [
+    {
+      "term": "EEG"
+    },
+    {
+      "term": "alpha oscillations"
+    },
+    {
+      "term": "neural plasticity"
+    },
+    {
+      "term": "sensitive period"
+    },
+    {
+      "term": "visual deprivation"
+    }
+  ],
+  "source_hash": "404924a71508f2b2fe63c4ddd7d578f2b24b3fbce482dbbc2aa141d47eb8e405"
+}
