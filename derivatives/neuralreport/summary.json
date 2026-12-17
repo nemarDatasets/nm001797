@@ -1,7 +1,7 @@
 {
   "qc_passed": true,
-  "generated_at": "2026-12-16T10:38:37+00:00",
-  "dataset_id": "10.5281_zenodo.5547291.claim-dfv2-5",
+  "generated_at": "2026-12-17T14:58:01+00:00",
+  "dataset_id": "nm001797",
   "dataset_title": "Dataset for the study Sensitive period for the plasticity of alpha activity in humans",
   "modality": "eeg",
   "wrapper_class": "NemarBidsEeg",
@@ -208,7 +208,7 @@
       "study": "NemarBidsEeg",
       "task": "Other",
       "device": "EEG",
-      "report": "nemarbidseeg/nemarbidseeg_light_20261216T103812Z_validation.html",
+      "report": "nemarbidseeg/nemarbidseeg_light_20261217T145755Z_validation.html",
       "snapshot_key": "nemarbidseeg_light",
       "figures": {},
       "primary": null,
@@ -226,30 +226,30 @@
       ],
       "branches": [],
       "owned": {},
-      "cache_root": "1c6170788f23612e",
+      "cache_root": "48e78b60e6129164",
       "complete": true
     },
-    "generated_at": "2026-12-16T10:38:12+00:00",
-    "invocation_id": "3ceee76da05c4f3e860cbfda0a2a1a23",
+    "generated_at": "2026-12-17T14:57:55+00:00",
+    "invocation_id": "3c002bbf4be849aba9fad37f5b46f9ec",
     "effective_query": "subject_index < 3",
     "projection": null,
     "timings": {
       "schema": 0,
       "extractors": {},
       "sections": {
-        "verdict": 0.00037522614002227783,
-        "overview": 0.0010937750339508057,
-        "data_volume": 0.0026862770318984985,
-        "study_overview": 0.4235992580652237,
-        "sensor3d": 0.00018480420112609863,
-        "events": 0.007621541619300842,
-        "evoked": 5.066394805908203e-06,
-        "decoding": 2.682209014892578e-06,
-        "drop_grid": 3.56137752532959e-06,
-        "encoding": 3.874301910400391e-06,
-        "connectivity": 2.115964889526367e-06,
-        "config": 0.008176073431968689,
-        "runtime": 0.0001936107873916626
+        "verdict": 0.0001971423625946045,
+        "overview": 0.0005354732275009155,
+        "data_volume": 0.00129757821559906,
+        "study_overview": 0.26182255148887634,
+        "sensor3d": 0.00012248754501342773,
+        "events": 0.004715472459793091,
+        "evoked": 2.8014183044433594e-06,
+        "decoding": 1.6689300537109375e-06,
+        "drop_grid": 1.9669532775878906e-06,
+        "encoding": 1.7136335372924805e-06,
+        "connectivity": 1.8477439880371094e-06,
+        "config": 0.005016550421714783,
+        "runtime": 0.00011430680751800537
       },
       "slurm_jobs": {},
       "slurm_queue": {},
@@ -257,7 +257,7 @@
       "extractor_prepare": {},
       "cluster": "auto",
       "mode": "cached",
-      "recorded_at": "2026-12-16T10:38:12+00:00",
+      "recorded_at": "2026-12-17T14:57:55+00:00",
       "context": {
         "study": "NemarBidsEeg",
         "task": null,
@@ -265,19 +265,19 @@
         "cluster": "auto",
         "analysis": "cdae9faa331f4af15da0ff50b943343f9f7714ae841aa309137813245dd8c59c"
       },
-      "total_s": 20.445331126451492,
-      "accounted_s": 20.335165664553642,
-      "overhead_s": 0.11016546189785004,
+      "total_s": 0.601383626461029,
+      "accounted_s": 0.47647666931152344,
+      "overhead_s": 0.12490695714950562,
       "phases": {
-        "events loading (Study.run)": 19.62484608590603,
-        "events url map": 0.18737709522247314,
-        "figures build": 0.005443468689918518,
-        "verdict": 0.0005946904420852661,
-        "report + figures": 0.5169043242931366
+        "events loading (Study.run)": 0.13357748091220856,
+        "events url map": 0.007112517952919006,
+        "figures build": 0.0016575604677200317,
+        "verdict": 0.00017827749252319336,
+        "report + figures": 0.33395083248615265
       },
       "steps": {}
     },
-    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261216T103812Z_validation.single.html"
+    "single_file_report": "nemarbidseeg/nemarbidseeg_light_20261217T145755Z_validation.single.html"
   },
   "failures": []
 }
