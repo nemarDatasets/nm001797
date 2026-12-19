@@ -1,3 +1,6 @@
+1.0.2 2026-12-19
+  - Replaced day-level acq_time dates with n/a in all 14 *_scans.tsv tables.
+
 1.0.1 2026-12-19
   - Documented 14-of-101 resting EEG subset, excluded clinical tables, and ethics citation in README.
 
