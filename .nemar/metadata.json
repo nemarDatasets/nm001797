@@ -2,7 +2,7 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for the study Sensitive period for the plasticity of alpha activity in humans",
-  "description": "EEG recordings from a study of the sensitive period for plasticity of alpha-band activity in the human brain. This BIDS release packages 14 converted recordings (about 1.27 hours) from a larger Zenodo deposit of 101 EDF files.",
+  "description": "Resting-state EEG recordings from infants and children, drawn from a study of the sensitive period for plasticity of alpha activity in the developing human brain. This BIDS release packages 14 of the 101 source EDF recordings (about 1.27 hours) from the original Zenodo deposit.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -33,7 +33,10 @@
       "term": "EEG"
     },
     {
-      "term": "alpha oscillations"
+      "term": "resting state"
+    },
+    {
+      "term": "alpha activity"
     },
     {
       "term": "neuroplasticity"
@@ -42,7 +45,7 @@
       "term": "sensitive period"
     },
     {
-      "term": "visual deprivation"
+      "term": "child development"
     }
   ],
   "related_identifiers": [
@@ -80,5 +83,6 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "1dfe1cf986c55dd3b45a0016bd7b6809357adaaf0008977cb377a85c117d45c3"
+  "methods_description": "Resting-state EEG recorded in infants and children and stored as EDF files. A subset of 14 recordings was converted to BIDS; individual clinical tables are excluded from participants.tsv.",
+  "source_hash": "0efe0fd3530b5c33f39db5a31804ae07fd53e9e1de339b93bc7d53c04be12c7c"
 }
