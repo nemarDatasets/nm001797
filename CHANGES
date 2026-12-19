@@ -1,2 +1,5 @@
+1.0.1 2026-12-19
+  - Documented 14-of-101 resting EEG subset, excluded clinical tables, and ethics citation in README.
+
 1.0.0 2026-12-19
   - Updated README and metadata to address reviewer feedback.
