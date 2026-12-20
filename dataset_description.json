@@ -1,7 +1,7 @@
 {
   "Name": "Dataset for the study Sensitive period for the plasticity of alpha activity in humans",
   "BIDSVersion": "1.9.0",
-  "Version": "1.0.2",
+  "Version": "1.0.3",
   "DatasetType": "raw",
   "License": "CC-BY-4.0",
   "Authors": [
@@ -17,10 +17,13 @@
     {
       "URL": "https://doi.org/10.5281/zenodo.5547291",
       "DOI": "10.5281/zenodo.5547291",
-      "Version": "1"
+      "Version": "Data_campus_DevCogNeurosci2021_zenodo01"
     }
   ],
+  "ReferencesAndLinks": [
+    "https://doi.org/10.1016/j.dcn.2021.100965"
+  ],
   "EthicsApprovals": [
-    "exempt: Publicly released open-access neurophysiology dataset; no additional institutional review required for secondary redistribution."
+    "In agreement with institutional ethics, study data are available upon request."
   ]
 }

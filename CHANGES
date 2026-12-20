@@ -1,8 +1,12 @@
-1.0.2 2026-12-19
+1.0.3	2026-12-20
+  - Removed the unsupported "exempt" ethics claim from dataset_description.json EthicsApprovals; it now quotes the companion paper's ethics sentence verbatim (Campus et al., 2021, doi:10.1016/j.dcn.2021.100965).
+  - Added the companion paper DOI to dataset_description.json ReferencesAndLinks; pinned SourceDatasets Version to the Zenodo version string Data_campus_DevCogNeurosci2021_zenodo01.
+  - Replaced the constant imputed age of 70 in participants.tsv with n/a for all 14 participants.
+  - Rewrote README: BrainVision format stated explicitly for the 14 converted recordings of the 101 source EDF files; added sampling rate, channel counts, duration, selection scope, absence of events files, and directory layout; removed the false "ethics statement not provided" line.
+  - Replaced the abridged LICENSE with the full CC-BY-4.0 legal code.
+1.0.2	2026-12-19
   - Replaced day-level acq_time dates with n/a in all 14 *_scans.tsv tables.
-
-1.0.1 2026-12-19
+1.0.1	2026-12-19
   - Documented 14-of-101 resting EEG subset, excluded clinical tables, and ethics citation in README.
-
-1.0.0 2026-12-19
+1.0.0	2026-12-19
   - Updated README and metadata to address reviewer feedback.
