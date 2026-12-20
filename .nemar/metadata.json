@@ -2,8 +2,8 @@
   "version": "2.0",
   "pipeline_stage": "validated",
   "title": "Dataset for the study Sensitive period for the plasticity of alpha activity in humans",
-  "description": "Resting-state EEG recordings from infants and children, collected to study the sensitive period for the plasticity of alpha activity in the developing human brain. This BIDS release packages 14 converted recordings (about 1.27 hours) from a larger Zenodo deposit of 101 EDF files.",
-  "methods_description": "Resting-state EEG recorded in infants and children and stored as EDF files. A subset of 14 recordings was converted to BIDS; individual clinical tables are excluded from participants.tsv.",
+  "description": "Resting-state EEG recordings from 14 participants, converted to BIDS from a larger Zenodo deposit of 101 EDF files. The data accompany a study of the sensitive period for plasticity of alpha-band activity in humans. Recordings were acquired continuously at 256 Hz with 18 to 21 EEG channels per participant.",
+  "methods_description": "Continuous resting-state EEG recorded at 256 Hz with 18-21 EEG channels (extended 10/20 system for most recordings), stored in BrainVision format. No event markers or auxiliary EOG/ECG/EMG channels are included. Total duration is about 1.27 hours across 14 recordings.",
   "license": "CC-BY-4.0",
   "dataset_type": "raw",
   "authors": {
@@ -31,13 +31,18 @@
   },
   "keywords": [
     {
-      "term": "EEG"
+      "term": "Electroencephalography",
+      "subject_scheme": "MeSH",
+      "scheme_uri": "https://id.nlm.nih.gov/mesh/",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D004569"
     },
     {
       "term": "resting state"
     },
     {
-      "term": "alpha oscillations"
+      "term": "Alpha Rhythm",
+      "subject_scheme": "MeSH",
+      "value_uri": "http://id.nlm.nih.gov/mesh/D000513"
     },
     {
       "term": "Neuronal Plasticity",
@@ -49,7 +54,7 @@
       "term": "sensitive period"
     },
     {
-      "term": "infants and children"
+      "term": "visual deprivation"
     }
   ],
   "related_identifiers": [
@@ -66,6 +71,11 @@
     {
       "identifier": "https://nemar.org/dataset/nm001797",
       "identifier_type": "URL",
+      "relation_type": "IsDescribedBy"
+    },
+    {
+      "identifier": "10.1016/j.dcn.2021.100965",
+      "identifier_type": "DOI",
       "relation_type": "IsDescribedBy"
     }
   ],
@@ -87,5 +97,5 @@
     ".vmrk",
     ".yml"
   ],
-  "source_hash": "53189b0c24928a60f1268856080ee1f246b8527e52522bffacc3b36c7b8031c2"
+  "source_hash": "184fd07ce389ea71053e2bb3af827cd4a8079ddf5aa3432cadd4f4095b3edb7f"
 }
